@@ -31,3 +31,4 @@ vim.keymap.set('n', '<leader>sc', builtin.colorscheme, { desc = 'Telescope color
 vim.keymap.set('n', '<leader>ht', builtin.help_tags,   { desc = 'Telescope help tags' })
 vim.keymap.set('n', '<leader>ht', builtin.help_tags,   { desc = 'Telescope help tags' })
 vim.keymap.set('n', '<leader>st', builtin.tags,        { desc = 'Telescope search tags' })
+vim.keymap.set('n', '<leader>sm', builtin.man_pages,   { desc = 'Telescope search man pages' })
