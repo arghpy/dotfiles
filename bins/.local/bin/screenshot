@@ -25,24 +25,24 @@ awc()
 fs()
 {
     NAME="$(dmenu -p 'Name:')"
-    maim ~/"${NAME}".jpg
-    dunstify "Saved in ~/${NAME}.jpg"
+    maim ~/"${NAME}".png
+    dunstify "Saved in ~/${NAME}.png"
 }
 
 #Take a screenshot of the current active window
 aws()
 {
     NAME="$(dmenu -p 'Name:')"
-    maim -i "$(xdotool getactivewindow)" ~/"${NAME}".jpg
-    dunstify "Saved in ~/${NAME}.jpg"
+    maim -i "$(xdotool getactivewindow)" ~/"${NAME}".png
+    dunstify "Saved in ~/${NAME}.png"
 }
 
 # select an area and save it
 ss()
 {
     NAME="$(dmenu -p 'Name:')"
-    maim -s ~/"${NAME}".jpg
-    dunstify "Saved in ~/${NAME}.jpg"
+    maim -s ~/"${NAME}".png
+    dunstify "Saved in ~/${NAME}.png"
 }
 
 
