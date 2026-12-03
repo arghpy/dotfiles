@@ -17,10 +17,12 @@ vim.api.nvim_create_autocmd('BufNewFile', {
   command = "0r ~/.config/nvim/skeletons/README-skeleton.md",
 })
 
--- Open opening a new file bash.sh, copy the skeleton into it
+-- Skeletons
+-- bash
 vim.api.nvim_create_autocmd('BufNewFile', {
-  desc = 'bash.sh skeleton file apply',
-  group = vim.api.nvim_create_augroup('bash.sh new file', { clear = true }),
+  desc = 'copy skeleton.sh',
+  group = vim.api.nvim_create_augroup('skeleton.sh', { clear = true }),
   pattern = "bash.sh",
-  command = "0r ~/.config/nvim/skeletons/bash-skeleton.sh",
+  command = "0r ~/.config/nvim/skeletons/skeleton.sh",
+})
 })
