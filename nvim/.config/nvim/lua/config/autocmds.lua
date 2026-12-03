@@ -25,4 +25,11 @@ vim.api.nvim_create_autocmd('BufNewFile', {
   pattern = "bash.sh",
   command = "0r ~/.config/nvim/skeletons/skeleton.sh",
 })
+
+-- html
+vim.api.nvim_create_autocmd('BufNewFile', {
+  desc = 'copy skeleton.html',
+  group = vim.api.nvim_create_augroup('skeleton.html', { clear = true }),
+  pattern = "*.html",
+  command = "0r ~/.config/nvim/skeletons/skeleton.html",
 })
