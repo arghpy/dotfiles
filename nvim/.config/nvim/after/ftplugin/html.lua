@@ -1,0 +1,12 @@
+-- insert html tags
+vim.keymap.set('n', '<M-d>',  ':norm o<div></div><ESC>==F<i',                          { desc = 'Insert Div'            })
+vim.keymap.set('n', '<M-p>',  ':norm o<p></p><ESC>==F<i',                              { desc = 'Insert Paragraph'      })
+vim.keymap.set('n', '<M-a>',  ':norm o<a href=""></a><ESC>==F"i',                      { desc = 'Insert Link'           })
+vim.keymap.set('n', '<M-u>',  ':norm o<ul><ESC>==o</ul><ESC>O<li></li><ESC>==F<i',     { desc = 'Insert Unordered list' })
+vim.keymap.set('n', '<M-o>',  ':norm o<ol><ESC>==o</ol><ESC>O<li></li><ESC>==F<i',     { desc = 'Insert Ordered list'   })
+vim.keymap.set('n', '<M-h>1', ':norm o<h1></h1><ESC>==F<i',                            { desc = 'Insert Header 1'       })
+vim.keymap.set('n', '<M-h>2', ':norm o<h2></h2><ESC>==F<i',                            { desc = 'Insert Header 2'       })
+vim.keymap.set('n', '<M-h>3', ':norm o<h3></h3><ESC>==F<i',                            { desc = 'Insert Header 3'       })
+vim.keymap.set('n', '<M-h>4', ':norm o<h4></h4><ESC>==F<i',                            { desc = 'Insert Header 4'       })
+vim.keymap.set('n', '<M-h>5', ':norm o<h5></h5><ESC>==F<i',                            { desc = 'Insert Header 5'       })
+vim.keymap.set('n', '<M-h>6', ':norm o<h6></h6><ESC>==F<i',                            { desc = 'Insert Header 6'       })
