@@ -9,14 +9,6 @@ vim.api.nvim_create_autocmd('TextYankPost', {
   end,
 })
 
--- Open opening a new file README.md, copy the skeleton into it
-vim.api.nvim_create_autocmd('BufNewFile', {
-  desc = 'README.md skeleton file apply',
-  group = vim.api.nvim_create_augroup('README.md new file', { clear = true }),
-  pattern = "README.md",
-  command = "0r ~/.config/nvim/skeletons/README-skeleton.md",
-})
-
 -- Skeletons
 -- bash
 vim.api.nvim_create_autocmd('BufNewFile', {
@@ -32,4 +24,12 @@ vim.api.nvim_create_autocmd('BufNewFile', {
   group = vim.api.nvim_create_augroup('skeleton.html', { clear = true }),
   pattern = "*.html",
   command = "0r ~/.config/nvim/skeletons/skeleton.html",
+})
+
+-- md
+vim.api.nvim_create_autocmd('BufNewFile', {
+  desc = 'copy skeleton.md',
+  group = vim.api.nvim_create_augroup('skeleton.md', { clear = true }),
+  pattern = "*.md",
+  command = "0r ~/.config/nvim/skeletons/skeleton.md",
 })
